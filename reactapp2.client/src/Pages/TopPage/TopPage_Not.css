@@ -1,0 +1,106 @@
+﻿.top-root {
+    min-height: 100dvh;
+    background: #f6f6f6;
+    color: #111;
+}
+
+.top-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px;
+    display: grid;
+    gap: 32px;
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+    .top-grid {
+        grid-template-columns: 320px 1fr;
+    }
+}
+
+
+/* サイドバー */
+.sidebar {
+    background: #cfcfcf;
+    border-radius: 20px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hello-box {
+    background: #e6e6e6;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.hello {
+    font-size: 14px;
+    color: #666;
+}
+
+.username {
+    margin-top: 6px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* ボタン */
+.nav-btn {
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-weight: 600;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04);
+    transition: opacity .15s;
+}
+
+    .nav-btn:hover {
+        opacity: .75;
+    }
+
+.logout {
+    background: #e27b7b;
+    color: #fff;
+    border-color: #e27b7b;
+}
+
+
+/* メインカード */
+.card {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 1px 6px rgba(0,0,0,.04);
+    border-radius: 24px;
+    padding: 32px;
+}
+
+.title {
+    font-size: 28px;
+    margin: 0 0 16px;
+    font-weight: 800;
+}
+
+.status-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.mut {
+    color: #666;
+}
+
+.error {
+    color: #b91c1c;
+    margin-top: 16px;
+}
